@@ -1,7 +1,6 @@
 # Employees Management System (EMS)
 
-> [!IMPORTANT]
-> Note: This project is currently under development. All the relevant details will be updated as the project progresses.
+
 
 ## 🚀 Project Overview
 The Employees Management System (EMS) is a robust, full-stack web application designed to streamline and optimize employee management processes for small- to medium-sized organizations. 
@@ -140,8 +139,6 @@ Prerequisites:
 
 * Git
 
-> [!IMPORTANT]
-> Note: This project is currently under development. Installation instructions will be updated as the project progresses.
 
 ### steps : 
 
@@ -244,21 +241,14 @@ Phase 4: Optimize for scalability and deploy a production-ready version.
 
 ## 🧑‍💻 Authors & Acknowledgments
 
-Darsh Jogi: Project Lead and Software Engineer
+Akash Jadhav
 
-Special Thanks: To all contributors and testers who made this project possible.
+Special Thanks: Prodigy InfoTech
 
 
-## 📄 License
-
-This project is licensed under the MIT License.
 
 ## 📬 Contact
 
-For any questions or support, feel free to reach out:
 
-Email: darshjogi001@gmail.com
+LinkedIn: [Akash Jadhav](https://www.linkedin.com/in/akash-jadhav-a5752a340/).
 
-LinkedIn: [Darsh Jogi](https://www.linkedin.com/in/darsh-jogi-info/).
-
-Thank you for visiting the Employees Management System (EMS) project! We hope it provides valuable insights into how technology can simplify employee management.

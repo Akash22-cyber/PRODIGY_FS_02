@@ -146,7 +146,7 @@ Prerequisites:
 
 ```
 
-https://github.com/Darsh-Jogi/Employee-Management-System.git
+https://github.com/Akash22-cyber/PRODIGY_FS_02
 
 ```
 
